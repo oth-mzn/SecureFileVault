@@ -80,7 +80,7 @@ def decrypt_file(encrypted_file_path, password):
 
     decrypted_data = aes.decrypt(nonce, encrypted_data, None)
 
-    output_path = encrypted_file_path[:-4] + ".decrypted"
+    output_path = encrypted_file_path[:-4]
 
     with open(output_path, "xb") as file:
         file.write(decrypted_data)
