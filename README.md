@@ -25,6 +25,12 @@ Le chiffrement repose sur AES-256-GCM. Le mot de passe est transformé en clé c
 - Scrypt
 - Cryptography
 
+## Prérequis
+
+- Python 3.10 ou supérieur
+- Tkinter (généralement inclus avec Python sous Windows)
+- Git
+
 ## Installation
 
 Cloner le dépôt :
